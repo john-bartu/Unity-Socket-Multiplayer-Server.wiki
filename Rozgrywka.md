@@ -1,8 +1,8 @@
 Gra ma "globalny czas"
 
-![img](https://raw.githubusercontent.com/john-bartu/Unity-Socket-Multiplayer-Server/blob/master/images/Day.png)
+![img]( https://raw.githubusercontent.com/john-bartu/Unity-Socket-Multiplayer-Server/master/images/Day.png )
 
-![img](https://raw.githubusercontent.com/john-bartu/Unity-Socket-Multiplayer-Server/blob/master/images/Night.png)
+![img]( https://raw.githubusercontent.com/john-bartu/Unity-Socket-Multiplayer-Server/master/images/Night.png )
 
 ## Pola
 * Jeżeli pole nie jest zasiane -> zasiej
