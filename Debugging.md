@@ -2,9 +2,6 @@
 
 Tool that allows us to pretty debug logs on console.
 
-#####:
-![alt text](https://raw.githubusercontent.com/john-bartu/debug-tools/master/showcase.png)
-
 ### Basics
 
 `Debug.Log("EXAMPLE");` - it simple print message to console
