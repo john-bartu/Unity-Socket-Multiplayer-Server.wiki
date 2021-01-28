@@ -20,4 +20,4 @@ Fukcja wyświetlająca statystyki
 ```c
 PrintStat();
 ```
-![](https://github.com/john-bartu/Unity-Socket-Multiplayer-Server/images/Statistics.png)
+![](https://github.com/john-bartu/Unity-Socket-Multiplayer-Server/blob/master/images/Statistics.png)
