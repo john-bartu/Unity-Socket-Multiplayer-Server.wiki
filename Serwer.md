@@ -4,5 +4,5 @@
 
 (założenie było takie że serwer sam nie wysyła nic do Clienta. Tylko na żądanie clienta serwer coś odpowiada)
 
-![](https://github.com/john-bartu/Unity-Socket-Multiplayer-Server/images/MicrosoftTeams-image.png)
+![](https://github.com/john-bartu/Unity-Socket-Multiplayer-Server/blob/master/images/MicrosoftTeams-image.png)
 Tak wygląda nowo postawiony serwer z uruchomioną komendą stat
